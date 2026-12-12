@@ -31,7 +31,7 @@ const glados = async () => {
       console.log(`[账号 ${accountNo}] UA: ${mask(ua, 8, 8)}`)
       const common = {
         'cookie': cookie,
-        'referer': `https://${domain}/console/checkin`,
+        'referer': `https://${domain}/api/user/checkin`,
         'user-agent': ua,
       }
       // 1. 执行签到（与原代码顺序完全一致）
